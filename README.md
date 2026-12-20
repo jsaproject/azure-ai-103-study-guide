@@ -101,5 +101,10 @@ Vector search captures conceptual meaning, while BM25 lexical search matches exa
 
 ## Practice More
 
-- Free 20-question AI-103 sample (no account required): **[Start free AI-103 practice exam](https://passitstudy.com/en/demo/?cert=msft_ai_103&tab=exam#demo)**
-- Full AI-103 blueprint and study pack (2,187 explained questions in EN/ES/PT): **[PassIT AI-103 page](https://passitstudy.com/en/certifications/msft_ai_103/)**
+- Explained sample questions (no sign-up): **[Read AI-103 practice questions](https://passitstudy.com/en/certifications/msft_ai_103/practice/)** ([ES](https://passitstudy.com/certifications/msft_ai_103/practice/) | [PT-BR](https://passitstudy.com/pt-br/certifications/msft_ai_103/practice/))
+- Free 20-question timed mock exam: **[Start free AI-103 practice exam](https://passitstudy.com/en/demo/msft_ai_103/#demo)**
+- Full AI-103 blueprint and study pack (2,187 explained questions, flashcards, cheatsheet, and guide in EN/ES/PT, €2.99 one-time for this certification): **[PassIT AI-103 page](https://passitstudy.com/en/certifications/msft_ai_103/)**
+
+## Related Free Study Guides
+
+[IAPP AIGP](https://github.com/jsaproject/iapp-aigp-study-guide) · [AWS AIF-C01](https://github.com/jsaproject/aws-aif-c01-study-guide) · [AWS AIP-C01](https://github.com/jsaproject/aws-aip-c01-study-guide) · [Anthropic Claude Architect (CCAR-F)](https://github.com/jsaproject/anthropic-claude-architect-study-guide) · [Google Cloud Generative AI Leader](https://github.com/jsaproject/gcp-generative-ai-leader-study-guide) · [NVIDIA NCA-GENL](https://github.com/jsaproject/nvidia-nca-genl-study-guide) · [Zabbix 7.0 ZCP](https://github.com/jsaproject/zabbix-7-zcp-study-guide)
